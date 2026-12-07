@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Ecologist</title>
+<style>
+:root {
+  --green: #234638;
+  --light: #f5f4ec;
+  --gold: #b89b65;
+  --text: #26352e;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
+nav {
+  background: var(--green);
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+nav strong { color: white; font-size: 20px; }
+nav a {
+  color: #f5f4ec;
+  text-decoration: none;
+  margin-left: 17px;
+  font: 14px Arial, sans-serif;
+}
+.hero {
+  background: linear-gradient(120deg,#234638,#637d61);
+  color: white;
+  padding: 100px 10%;
+}
+.hero small {
+  color: #e2d3ad;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.hero h1 {
+  font-size: clamp(40px,7vw,72px);
+  line-height: 1.1;
+  max-width: 750px;
+  margin: 20px 0;
+}
+.hero p { max-width: 600px; font-size: 19px; }
+section { padding: 65px 10%; }
+h2 { color: var(--green); font-size: 32px; }
+.eyebrow {
+  color: #9a8052;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font: 12px Arial, sans-serif;
+}
+.about { max-width: 800px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border-bottom: 3px solid var(--gold);
+}
+.card h3 { color: var(--green); }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
+}
+.gallery img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.caption { font-size: 14px; color: #64736a; }
+.cv {
+  background: #e8e9dc;
+  text-align: center;
+}
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+footer {
+  background: var(--green);
+  color: white;
+  padding: 35px 10%;
+  text-align: center;
+}
+a { color: var(--green); }
+footer a { color: #f1dfb6; }
+@media(max-width:600px) {
+  nav { justify-content: center; }
+  nav a { margin: 5px; }
+  .hero { padding: 65px 8%; }
+  section { padding: 45px 8%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <strong>YOUR NAME</strong>
+  <div>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#fieldwork">Fieldwork</a>
+    <a href="#photography">Photography</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <small>Ecologist · Researcher · Naturalist</small>
+  <h1>Exploring the natural world through ecology.</h1>
+  <p>
+    Welcome to my research portfolio. I document my work,
+    field experiences and interests in biodiversity,
+    ecosystems and conservation.
+  </p>
+</header>
+
+<section id="about">
+  <div class="eyebrow">A little about me</div>
+  <h2>About Me</h2>
+  <div class="about">
+    <p>
+      Hello! I am YOUR NAME, an ecologist with three years
+      of experience in ecological research and fieldwork.
+    </p>
+    <p>
+      My work has allowed me to explore ecological systems,
+      document biodiversity and develop an interest in
+      understanding the relationships between organisms
+      and their environments.
+    </p>
+    <p>
+      I am currently looking for PhD opportunities and
+      interested in pursuing research in YOUR RESEARCH INTERESTS.
+    </p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="eyebrow">What I work on</div>
+  <h2>Research & Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Project One</h3>
+      <p>Write about your first ecology project, your role,
+      study area and key findings.</p>
+    </div>
+    <div class="card">
+      <h3>Project Two</h3>
+      <p>Describe another research project or biodiversity
+      survey you have participated in.</p>
+    </div>
+    <div class="card">
+      <h3>Research Interests</h3>
+      <p>Describe the ecological questions you hope to
+      investigate during your PhD.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fieldwork">
+  <div class="eyebrow">Beyond the desk</div>
+  <h2>Fieldwork & Experiences</h2>
+  <p>
+    A collection of field experiences, ecological surveys,
+    observations and research activities.
+  </p>
+  <div class="cards">
+    <div class="card">
+      <h3>Field Surveys</h3>
+      <p>Add details of your survey methods and experiences.</p>
+    </div>
+    <div class="card">
+      <h3>Study Sites</h3>
+      <p>Introduce the ecosystems and landscapes you have studied.</p>
+    </div>
+  </div>
+</section>
+
+<section id="photography">
+  <div class="eyebrow">Through my lens</div>
+  <h2>Photography & Observations</h2>
+  <p>A visual record of the biodiversity and landscapes I encounter.</p>
+  <div class="gallery">
+    <div>
+      <img src="fieldwork.jpg" alt="Ecological fieldwork">
+      <p class="caption">Fieldwork and observations</p>
+    </div>
+    <div>
+      <img src="wildlife.jpg" alt="Wildlife photograph">
+      <p class="caption">Wildlife and biodiversity</p>
+    </div>
+    <div>
+      <img src="habitat.jpg" alt="Natural habitat">
+      <p class="caption">Habitats and landscapes</p>
+    </div>
+  </div>
+</section>
+
+<section class="cv">
+  <div class="eyebrow">Academic profile</div>
+  <h2>Curriculum Vitae</h2>
+  <p>Explore my academic background, research experience and skills.</p>
+  <a class="btn" href="cv.pdf" target="_blank">Download My CV</a>
+</section>
+
+<section id="contact">
+  <div class="eyebrow">Get in touch</div>
+  <h2>Contact</h2>
+  <p>Interested in research collaboration or PhD opportunities?</p>
+  <p>Email: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+  <p>LinkedIn: <a href="YOUR_LINKEDIN_URL">My LinkedIn Profile</a></p>
+  <p>Google Scholar: <a href="YOUR_SCHOLAR_URL">My Research Profile</a></p>
+</section>
+
+<footer>
+  <p>YOUR NAME · Ecologist & Researcher</p>
+  <p>Exploring, documenting and understanding nature.</p>
+</footer>
+
+</body>
+</html>
